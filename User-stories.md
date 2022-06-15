@@ -1,7 +1,7 @@
 
 
 
-##User Story: Question QA #13
+#User Story: Question QA #13
 An QA Analyst should have questions admins created submitted to a QA process upon creation and must be reviewed before being made active for selection.
 The process should have the following phases:
 Grammar
