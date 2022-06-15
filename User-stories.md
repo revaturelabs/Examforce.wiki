@@ -1,4 +1,6 @@
-# User Story: Question QA 13
+
+
+# User Story: Question QA #13
 An QA Analyst should have questions admins created submitted to a QA process upon creation and must be reviewed before being made active for selection.
 The process should have the following phases:
 Grammar
@@ -8,17 +10,17 @@ Once all phases are passed it should become active in the question category.
 
 Additionally, all questions flagged by Registered Users should also appear in this process but remain active.
 
-##User Story: Question Creation #12
+# User Story: Question Creation #12
 An Admin should be able to create new questions, determining the style of question, question title, question body, question answers, and the question category. If the category does not yet exist, the Admin should be able to create it.
 
-##User Story: Exam Creation #11
+# User Story: Exam Creation #11
 An Admin should be able to create new exams, determining the name, duration of the exam, the question categories, and the number of questions to be selected from that category.
 For example, an Admin makes an exam covering salesforce administration topics naming it 'Salesforce Admin'. They select a duration of 60 minutes and decide they want categories of Security and UI Customization. Within those categories, they then decide they want 20 questions, out of a possible maximum of however many questions exist for that category, from each category to be displayed for the exam.
 
-##User Story: Submit Exam #10
+# User Story: Submit Exam #10
 A Registered User should be able to submit an exam in progress. Upon doing so a confirmation modal should display asking the user if they are sure they want to submit it. It should highlight any remaining unanswered questions, or questions still marked for review. If the submission is confirmed, the score should be calculated and results displayed for the Registered User.
 
-##User Story: Flag Questions #9
+# User Story: Flag Questions #9
 A Registered User should be able to flag a question they believe is wrong, has a typo, or is otherwise problematic. This should result in a modal that allows the user to write a comment and select a category and possibly sub-category for why it was flagged.
 Categories should be as follows:
 •	Out of Date
@@ -29,23 +31,23 @@ o	Punctuation
 o	Other
 •	Other
 
-##User Story: Mark Question For Review #8
+# User Story: Mark Question For Review #8
 A Registered User taking an exam should be able to toggle a question for review.
 
-##User Story: Navigate Questions #7
+# User Story: Navigate Questions #7
 A Registered User while taking an exam should be able to go to the next question, or to the previous question, or select the specific question from the exam overview to jump to.
 
-##User Story: Exam Duration #6
+# User Story: Exam Duration #6
 A Registered User should be able to see the time remaining for the exam, and when the duration reaches zero the exam in its current state should be submitted.
 
-##User Story: Exam Progress #5
+# User Story: Exam Progress #5
 A Registered User should see an overview of their exam progress during an exam. This should show the number of questions, and their status color-coded as below:
 •	Answered (Light Blue)
 •	Unanswered (Grey)
 •	Marked for Review (Light Yellow)
 •	Flagged (Light Red)
 
-##User Story: Answer Exam Questions #4
+# User Story: Answer Exam Questions #4
 A Registered User once in an exam should be able to answer questions of the following types:
 True/False (Choose if the statement is true or false)
 Multiple Choice (Choose one of X answers)
@@ -53,11 +55,11 @@ Multiple Select (Choose X of Y answers)
 Short Answer (Write a short answer)
 Matching (Match item in Column 1 to item in Column 2)
 
-##User Story: Select Exam #3
+# User Story: Select Exam #3
 Registered Users should be able to select an available exam to start the exam.
 
-##User Story: Register #2
+# User Story: Register #2
 A Guest should be able to register as a user.
 
-##User Story: Login #1
+# User Story: Login #1
 A Registered User should be able to login to the experience.
