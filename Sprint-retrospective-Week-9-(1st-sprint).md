@@ -1,0 +1,54 @@
+# 06/13/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+
+## Kathryn Olsen
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+## Nate Kappler
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers:
+ 
+# 06/14/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+
+## Kathryn Olsen
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+## Nate Kappler
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers:
+ 
