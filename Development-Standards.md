@@ -1,0 +1,23 @@
+# Development Standards
+These standards should prove to benefit the developers working on Examforce as well as those who will be working on it in the future. They should be designed to make the development process more efficient and easier to maintain.
+## Casing
+- Pascal Case : Class Names e.g. MyClass
+- Camel Case : Variable and Method Names e.g. myMethod
+- Kebab Case : 
+- Snake Case : For controller and helper classes
+
+## Naming Conventions
+- TriggerHelper_{Trigger Name} : For Trigger helpers
+- LwcController_{Component Name} : For LWC controllers
+- AuraController_{Component Name} : For Aura Component controllers
+- VisualforceController_{Page Name} : For Visualforce pages
+- Test_{Object Name} : Test Classes
+
+## Self Documenting Code
+- Variables should be descriptive whole nouns or adjectives
+- Methods and functions should be descriptive whole verb/s
+
+## Style Guide
+### LWC
+- Standard components should be wrapped in a container (div, span, etc) and the wrapper container should have the styling to that. Avoid styling standard components whenever possible.
+- Use standard components whenever possible.
