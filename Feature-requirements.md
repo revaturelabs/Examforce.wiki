@@ -1,6 +1,6 @@
 ## User Story: Login #1
 A Registered User should be able to login to the experience.
-- Yury 06/15/22 : Digital experience website...
+Yury 06/15/22 : Digital experience website...
 
 ## User Story: Register #2
 A Guest should be able to register as a user.
@@ -67,4 +67,4 @@ Additionally, all questions flagged by Registered Users should also appear in th
 An Admin should be able to import bulk questions in GIFT format, assign them a category, and have them submitted to the QA process.
 
 ## User Story: Exam History #15
-** No Description Given **
+*No Description Given*
