@@ -1,9 +1,9 @@
 # 06/13/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Learned about LWC
+- What I'm going to do: Continue to catch up on badges
+- Blockers: None
 
 ## Charles Zablon
 - What I did:
