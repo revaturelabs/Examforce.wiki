@@ -19,6 +19,7 @@ These standards should prove to benefit the developers working on Examforce as w
 ## Self Documenting Code
 - Variables should be descriptive whole nouns or adjectives
 - Methods and functions should be descriptive whole verb/s
+- Avoid using abbreviations. E.g. Use questionAnswer rather than qa
 
 ## Style Guide
 ### LWC
