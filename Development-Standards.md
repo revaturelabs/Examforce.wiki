@@ -1,16 +1,17 @@
 # Development Standards
 These standards should prove to benefit the developers working on Examforce as well as those who will be working on it in the future. They should be designed to make the development process more efficient and easier to maintain.
+
+## Declarative vs. Imperative
+- Use declarative tools whenever possible (use a flow or formula field instead of Apex)
+
+## Objects
+- Avoid record types, use pick list instead (Whenever possible)
+
 ## Casing
 - Pascal Case : Class Names e.g. `MyClass`
 - Camel Case : Variable and Method Names e.g. `myMethod`
 - Kebab Case : 
 - Snake Case : For controller and helper classes
-
-## Objects
-- Avoid record types, use pick list instead (Whenever possible)
-
-## Declarative vs. Imperative
-- Use declarative tools whenever possible (use a flow or formula field instead of Apex)
 
 ## Naming Conventions
 - `TriggerHelper_{Trigger Name}` : For Trigger helpers
