@@ -11,7 +11,7 @@ These standards should prove to benefit the developers working on Examforce as w
 - Pascal Case : Class Names e.g. `MyClass`
 - Camel Case : Variable and Method Names e.g. `myMethod`
 - Kebab Case : 
-- Snake Case : For controller and helper classes
+- Snake Case : For controller and helper classes e.g. `TriggerHelper_Account`
 
 ## Naming Conventions
 - `TriggerHelper_{Trigger Name}` : For Trigger helpers
