@@ -63,8 +63,8 @@ Once all phases are passed it should become active in the question category.
 
 Additionally, all questions flagged by Registered Users should also appear in this process but remain active.
 
-## User Story: Import Questions
+## User Story: Import Questions #14
 An Admin should be able to import bulk questions in GIFT format, assign them a category, and have them submitted to the QA process.
 
-## User Story: Exam History
+## User Story: Exam History #15
 ** No Description Given **
