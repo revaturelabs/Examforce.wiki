@@ -4,8 +4,6 @@ These standards should prove to benefit the developers working on Examforce as w
 ## General
 - Use declarative tools whenever possible (use a flow or formula field instead of Apex)
 - Give preference to LDS and the Wire Service over imperative solutions
-
-## Objects
 - Avoid record types, use pick list instead (Whenever possible)
 
 ## Casing
