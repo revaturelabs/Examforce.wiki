@@ -1,7 +1,7 @@
 # Development Standards
 These standards should prove to benefit the developers working on Examforce as well as those who will be working on it in the future. They should be designed to make the development process more efficient and easier to maintain.
 ## Casing
-- Pascal Case : Class Names e.g. MyClass
+- Pascal Case : Class Names e.g. `MyClass`
 - Camel Case : Variable and Method Names e.g. myMethod
 - Kebab Case : 
 - Snake Case : For controller and helper classes
