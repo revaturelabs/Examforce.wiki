@@ -6,6 +6,9 @@ These standards should prove to benefit the developers working on Examforce as w
 - Kebab Case : 
 - Snake Case : For controller and helper classes
 
+## Objects
+- Avoid record types, use pick list instead (Whenever possible)
+
 ## Naming Conventions
 - TriggerHelper_{Trigger Name} : For Trigger helpers
 - LwcController_{Component Name} : For LWC controllers
