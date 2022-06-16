@@ -18,10 +18,10 @@ Matching (Match item in Column 1 to item in Column 2)
 
 # User Story: Exam Progress #5
 A Registered User should see an overview of their exam progress during an exam. This should show the number of questions, and their status color-coded as below:
-•	Answered (Light Blue)
-•	Unanswered (Grey)
-•	Marked for Review (Light Yellow)
-•	Flagged (Light Red)
+-	Answered (Light Blue)
+-	Unanswered (Grey)
+-	Marked for Review (Light Yellow)
+-	Flagged (Light Red)
 
 # User Story: Exam Duration #6
 A Registered User should be able to see the time remaining for the exam, and when the duration reaches zero the exam in its current state should be submitted.
@@ -35,13 +35,13 @@ A Registered User taking an exam should be able to toggle a question for review.
 # User Story: Flag Questions #9
 A Registered User should be able to flag a question they believe is wrong, has a typo, or is otherwise problematic. This should result in a modal that allows the user to write a comment and select a category and possibly sub-category for why it was flagged.
 Categories should be as follows:
-•	Out of Date
-•	Incorrect
-•	Grammar
-o	Spelling Mistakes
-o	Punctuation
-o	Other
-•	Other
+-	Out of Date
+-	Incorrect
+-	Grammar
+-	Spelling Mistakes
+-	Punctuation
+-	Other
+-	Other
 
 # User Story: Submit Exam #10
 A Registered User should be able to submit an exam in progress. Upon doing so a confirmation modal should display asking the user if they are sure they want to submit it. It should highlight any remaining unanswered questions, or questions still marked for review. If the submission is confirmed, the score should be calculated and results displayed for the Registered User.
