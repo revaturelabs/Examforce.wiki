@@ -27,5 +27,5 @@ These standards should prove to benefit the developers working on Examforce as w
 
 ## Style Guide
 ### LWC
-- Standard components should be wrapped in a container (`div`, `span`, etc) and the wrapper container should have the styling to that. Avoid styling standard components whenever possible.
+- Standard components should be wrapped in a container (`div`, `span`, etc) and the wrapper container should have the styling applied to it. Avoid styling standard components whenever possible.
 - Use standard components whenever possible.
