@@ -9,6 +9,9 @@ These standards should prove to benefit the developers working on Examforce as w
 ## Objects
 - Avoid record types, use pick list instead (Whenever possible)
 
+## Declarative vs. Imperative
+- Use declarative tools whenever possible (use a flow or formula field instead of Apex)
+
 ## Naming Conventions
 - `TriggerHelper_{Trigger Name}` : For Trigger helpers
 - `LwcController_{Component Name}` : For LWC controllers
