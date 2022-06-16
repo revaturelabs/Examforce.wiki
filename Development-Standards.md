@@ -9,7 +9,7 @@ These standards should prove to benefit the developers working on Examforce as w
 
 ## Casing
 - Pascal Case : Class Names e.g. `MyClass`
-- Camel Case : Variable and Method Names e.g. `myMethod`
+- Camel Case : Variable and Method Names e.g. `myMethod()`
 - Kebab Case : 
 - Snake Case : For controller and helper classes e.g. `TriggerHelper_Account`
 
