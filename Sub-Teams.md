@@ -1,4 +1,4 @@
-### 1. User Login/Registration/Logout
+### User Login/Registration/Logout
 Channel: vanquish-iv-a-new-code
 - Reis Taylor
 - Yura Pushkarev
@@ -6,14 +6,14 @@ Channel: vanquish-iv-a-new-code
 - Korey Iwahashi
 
 
-### 2. Implement Data Model
+### Implement Data Model
 Channel: amplifier-spartan-initiative
 - Trenton Teasdale
 - Matt McCain
 - Alex Griggs
 
 
-### 3. Roles and Security
+### Roles and Security
 Channel:
 - Nate Kappler
 - Kathryn Olsen
