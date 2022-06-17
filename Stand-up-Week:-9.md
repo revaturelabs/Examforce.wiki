@@ -237,9 +237,9 @@
 - Blockers: Still not good with frontend stuff, have to practice more of that
 
 ## Charles Zablon
-- What I did: 
-- What I'm going to do:
-- Blockers: 
+- What I did: Trailheads
+- What I'm going to do: Trailheads
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did: P3, Trailhead, LWC, Cert Exam
