@@ -1,5 +1,5 @@
 ### 1. User Login/Registration/Logout
-Channel: 
+Channel: vanquish-iv-a-new-code
 - Reis Taylor
 - Yura Pushkarev
 - Charles Zablar
@@ -7,7 +7,7 @@ Channel:
 
 
 ### 2. Implement Data Model
-Channel: 
+Channel: amplifier-spartan-initiative
 - Trenton Teasdale
 - Matt McCain
 - Alex Griggs
