@@ -232,9 +232,9 @@
 # 06/17/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Collaborated on the ERD
+- What I'm going to do: Trailhead, more ERD, hopefully something else in P3
+- Blockers: Still not good with frontend stuff, have to practice more of that
 
 ## Charles Zablon
 - What I did:
