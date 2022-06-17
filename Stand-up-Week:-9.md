@@ -237,52 +237,52 @@
 - Blockers: Still not good with frontend stuff, have to practice more of that
 
 ## Charles Zablon
-- What I did:
+- What I did: 
 - What I'm going to do:
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Trailhead, LWC, Cert Exam
+- What I'm going to do: P3, Notes, Cert Exam
+- Blockers: Time
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: ERD, P3, Cert Exam
+- What I'm going to do: Cert Exam
+- Blockers: Sleep
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Notes, LWC, Orgs, GIT commands, P3
+- What I'm going to do: LWC, P3
+- Blockers: Internet Connectivity, Rain
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Epic Stories, ERD
+- What I'm going to do: P3, Packages
+- Blockers: None
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, New Material, Trailheads
+- What I'm going to do: Trailheads, Material
+- Blockers: None
 
 ## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Practice Exam Pd1, Platform App Buiilder
+- What I'm going to do: Review
+- Blockers: Daughters Birthday Party
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Trailhead, Notes
+- What I'm going to do: Notes, Practice for ADM Cert
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: LWC Trailhead, P3
+- What I'm going to do: P3, LWC
+- Blockers: Time, Sick
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: Lecture, P3
+- What I'm going to do: Lecture Notes P3
+- Blockers: P3
  
