@@ -1,10 +1,10 @@
-## User Story: Login #1
 #### Story Points : 3
+## User Story: Login #1
 A Registered User should be able to login to the experience. <br />
 Yury 06/15/22 : Digital experience website...
 
-## User Story: Register #2
 #### Story Points : 3
+## User Story: Register #2
 A Guest should be able to register as a user.
 
 ## User Story: Select Exam #3
