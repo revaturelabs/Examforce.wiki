@@ -7,7 +7,7 @@
 - Pascal Case : Class Names e.g. `MyClass`
 - Camel Case : Variable and Method Names e.g. `myMethod()`
 - Kebab Case : When calling components in LWC.
-- Snake Case : For controller and helper classes e.g. `TriggerHelper_Account`
+- Snake Case : For controller and helper classes e.g. `TriggerHelper_Account`, also for custom fields and objects
 
 ## Naming Conventions
 - `TriggerHelper_{Trigger Name}` : For Trigger helpers
