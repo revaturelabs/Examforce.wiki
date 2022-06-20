@@ -2,7 +2,6 @@
 #### Story Points : 3
 
 A Registered User should be able to login to the experience. <br />
-Yury 06/15/22 : Digital experience website...
 
 #### Story Points : 3
 ## User Story: Register #2
