@@ -3,7 +3,7 @@ Channel: vanquish-iv-a-new-code
 - Reis Taylor
 - Yura Pushkarev
 - Charles Zablar
-- Korey Iwahashi
+- Kory Iwahashi
 
 
 ### Implement Data Model
@@ -19,3 +19,24 @@ Channel:
 - Kathryn Olsen
 - Samir Kalouf
 - Louis Barrilleaux
+
+### Multiple Choice Component Creation
+- Kory Iwahashi
+- Louis Barrilleaux
+- Alex Griggs
+
+### True/False Component Creation
+- Matt McCain
+- Kathryn Olsen
+
+### Multi-Select Component Creation
+- Trenton Teasdale
+- Charles Zablar
+
+### Short Answer Component Creation
+- Yura Pushkarev
+- Samir Kalouf
+
+### Matching Component Creation
+- Reis Taylor
+- Nate Kappler
