@@ -44,4 +44,29 @@ Channel:
 ### CSS Resource 
 - Trenton Teasdale
 
+### Timer
+- Samir
+- Matthew
 
+### Progress Tracker
+- Kathryn
+- Korey
+- Alex
+
+### Flag Question (to Case)
+- Nate Kappler
+- Trenton Teasdale
+
+### Submission Review
+- Reis
+- Yury
+
+### Submit Confirmation
+- Louis
+- Charles
+
+### Exam Component
+- Alex
+- Samir
+- Korey
+- Charles
