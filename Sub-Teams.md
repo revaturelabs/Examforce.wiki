@@ -20,7 +20,7 @@ Channel:
 - Samir Kalouf
 - Louis Barrilleaux
 
-### Multiple Choice Component Creation
+### Multiple Choice/Radio Selection Component Creation
 - Kory Iwahashi
 - Louis Barrilleaux
 - Alex Griggs
