@@ -50,7 +50,7 @@ Channel:
 
 ### Progress Tracker
 - Kathryn
-- Korey
+- Kory
 - Alex
 
 ### Flag Question (to Case)
@@ -68,5 +68,5 @@ Channel:
 ### Exam Component
 - Alex
 - Samir
-- Korey
+- Kory
 - Charles
