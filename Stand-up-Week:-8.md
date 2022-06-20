@@ -11,9 +11,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied for QC, P3, Trailhead
+- What I'm going to do: QC, Quizes, Trailhead
+- Blockers: Time
 
 ## Kory Iwahashi
 - What I did:
