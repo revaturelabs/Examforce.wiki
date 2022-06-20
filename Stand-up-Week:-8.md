@@ -6,9 +6,9 @@
 - Blockers: None
 
 ## Charles Zablon
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailheads
+- What I'm going to do: QC
+- Blockers: Time
 
 ## Kathryn Olsen
 - What I did: Studied for QC, P3, Trailhead
