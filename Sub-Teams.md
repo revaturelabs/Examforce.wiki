@@ -40,3 +40,8 @@ Channel:
 ### Matching Component Creation
 - Reis Taylor
 - Nate Kappler
+
+### CSS Resource 
+- Trenton Teasdale
+
+
