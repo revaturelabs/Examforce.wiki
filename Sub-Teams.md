@@ -2,7 +2,7 @@
 Channel: vanquish-iv-a-new-code
 - Reis Taylor
 - Yura Pushkarev
-- Charles Zablar
+- Charles Zablon
 - Kory Iwahashi
 
 
@@ -31,7 +31,7 @@ Channel:
 
 ### Multi-Select Component Creation
 - Trenton Teasdale
-- Charles Zablar
+- Charles Zablon
 
 ### Short Answer Component Creation
 - Yura Pushkarev
