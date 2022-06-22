@@ -127,9 +127,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3 Component, Trailhead
+- What I'm going to do: P3 Component, Trailhead
+- Blockers: Time
 
 ## Kory Iwahashi
 - What I did:
