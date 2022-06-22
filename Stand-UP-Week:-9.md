@@ -117,39 +117,39 @@
 # 06/22/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Research Infosys, Practice Apex Basics
+- What I'm going to do:  Practice Testing, Practice Apex, Finish Portfolio
+- Blockers: None
 
 ## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Landing Page, Trailhead
+- What I'm going to do: PD1, Practice Exams
+- Blockers: None
 
 ## Kathryn Olsen
-- What I did: P3 Component, Trailhead
-- What I'm going to do: P3 Component, Trailhead
-- Blockers: Time
+- What I did: P3 Component, Trailhead, Apex Basics, Apex Challenges
+- What I'm going to do: P3 Component, Apex Challenges 
+- Blockers: None
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: Multiple Choice Component, Success Page, PD1, Studied
+- What I'm going to do: P3, PD1
+- Blockers: None
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Research Infosys, Apex Challenges
+- What I'm going to do: Portfolio, P3, PD1 Practice
+- Blockers: Internet Connection
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Question Component, Apex Challenges
+- What I'm going to do: Finish Components
+- Blockers: Experience site is not allowing us to view our component
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Matching Question Component
+- What I'm going to do: Component, PD1, Portfolio
+- Blockers: Component 
 
 ## Reis Taylor
 - What I did:
@@ -157,19 +157,19 @@
 - Blockers: 
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Apex Challenges
+- What I'm going to do: P3, Apex Challenges
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3 Components, PD1
+- What I'm going to do: P3 Componenets, PD1, Tests
+- Blockers: None
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: P3, Apex Challenges
+- What I'm going to do: P3, Apex Challenges, PD1
+- Blockers: All of the above 
 
 
 # 06/23/22
