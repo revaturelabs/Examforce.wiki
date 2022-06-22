@@ -1,59 +1,60 @@
 # 06/20/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Database team polished Schema, Package System
+- What I'm going to do: Prepare for QC, P3
+- Blockers: None
 
 ## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Trailheads
+- What I'm going to do: QC
+- Blockers: Time
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied for QC, P3, Trailhead
+- What I'm going to do: QC, Quizes, Trailhead
+- Blockers: Time
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: LWC Notes
+- What I'm going to do: P3
+- Blockers: Very busy weekend, Sleep
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Review Notes and Videos, Trailhead, P3 Meetings
+- What I'm going to do: QC
+- Blockers: Internet
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: ERD, Package work
+- What I'm going to do: Package work
+- Blockers: None
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Trailhead, Study for Quizes & QC
+- What I'm going to do: QC, P3
+- Blockers: None
 
 ## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Reviewed PD1 Focus on Force, Notecards
+- What I'm going to do: Study LWC
+- Blockers: Daughters at Camp/Birthday Party
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Package Trailheads, LWC
+- What I'm going to do: Quizes, P3 work
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied Notes/Trailheads
+- What I'm going to do: PD1, P3
+- Blockers: None
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: Lecture Notes | Code Along 
+- What I'm going to do: P3, PD1
+- Blockers: P3 PD1
+ 
  
 # 06/21/22
  
