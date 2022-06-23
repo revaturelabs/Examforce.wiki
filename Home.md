@@ -1,2 +1,3 @@
-## Welcome to the Examforce wiki!
+## Important Pages
+[Development Standards](./'Development Standards')
 
