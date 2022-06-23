@@ -185,9 +185,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Component, Focus on Force
+- What I'm going to do: P3, Component, Focus on Force
+- Blockers: Time
 
 ## Kory Iwahashi
 - What I did:
