@@ -175,14 +175,14 @@
 # 06/23/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: P3, Trailhead Badges, Portfolio
+- What I'm going to do:  Trailhead Badges, Apex Challenges, Study for QC
+- Blockers: None
 
 ## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Trailheads, QC, P3, Component, Home Landing Page
+- What I'm going to do: Component, QC, P3, Component
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did: P3, Component, Focus on Force
@@ -190,44 +190,44 @@
 - Blockers: Time
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: P3 Troubleshooting
+- What I'm going to do: QC, Portfolio, PD1
+- Blockers: Time
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Review for QC
+- What I'm going to do: Trailheads, Portfolio, QC Prep, P3
+- Blockers: Internet Connectivity 
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Question Component, Apex Challenges, Exam component
+- What I'm going to do: Components
+- Blockers: Time
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3 Component
+- What I'm going to do: P3, Focus on Force, Portfolio
+- Blockers: P3
 
 ## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Pd1, Platform App Builder Exam
+- What I'm going to do: Portfolio, LinkdIn
+- Blockers: None
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Notes, P3, Trailhead
+- What I'm going to do: P3, Portfolio
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Troubleshooting P3
+- What I'm going to do: P3, Focus on Force
+- Blockers: P3
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: P3, PD1
+- What I'm going to do: P3
+- Blockers: P3, Time
 
 
 # 06/24/22
