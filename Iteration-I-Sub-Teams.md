@@ -1,28 +1,22 @@
 ### Documentation
-Yury 
-Samir
+- Yury 
+- Samir
 
 ### Home Page
 
 
 ### Exam
-Reis
-Kathryn
-Kory
-Charles
-Nate
-Trenton
+- Reis
+- Kathryn
+- Kory
+- Charles
+- Nate
+- Trenton
 
 ### Testing
-Matt
-Alex
-Louis
-
-
-
-
-
-
+- Matt
+- Alex
+- Louis
 
 ### User Login/Registration/Logout
 Channel: vanquish-iv-a-new-code
