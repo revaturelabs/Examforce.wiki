@@ -11,7 +11,7 @@
 
 ## Naming Conventions
 - `TriggerHelper_{Trigger Name}` : For Trigger helpers
-- `LwcController_{Component Name}` : For LWC controllers
+- `LWC_{Component Name}` : For LWC controllers
 - `AuraController_{Component Name}` : For Aura Component controllers
 - `VisualforceController_{Page Name}` : For Visualforce pages
 - `Test_{Object Name}` : Test Classes
