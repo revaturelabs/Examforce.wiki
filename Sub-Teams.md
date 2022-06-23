@@ -1,5 +1,6 @@
 ### Documentation
 Yury 
+Samir
 
 ### Home Page
 
@@ -10,7 +11,6 @@ Kathryn
 Kory
 Charles
 Nate
-Samir
 Trenton
 
 ### Testing
