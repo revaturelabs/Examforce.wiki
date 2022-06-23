@@ -95,4 +95,5 @@ Channel:
 - Alex
 - Samir
 - Kory
+- Trenton
 - Charles
