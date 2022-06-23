@@ -1,288 +1,68 @@
-# 06/20/22
- 
+## Team Retrospective 
+<!--Insert link to board jam-->
+
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: : 
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve:  
 
 ## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
-# 06/21/22
- 
-## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
-
-## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
-## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
- ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
-
-
-# 06/22/22
- 
-## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
-
-## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
-## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
- ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
-
-
-# 06/23/22
- 
-## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
-
-## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
-## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
- ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
-
-
-# 06/24/22
- 
-## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
-
-## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
-## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
- ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
-
-## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
- 
+- What went well:
+- How do I continue my success:  
+- What did not go well:
+- How can I improve: 
