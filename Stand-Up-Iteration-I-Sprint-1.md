@@ -233,39 +233,39 @@
 # 06/24/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Exam Module
+- What I'm going to do: Prepare Client Meeting, PD1 Practice Test
+- Blockers: P3
 
 ## Charles Zablon
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, QC Study
+- What I'm going to do: P3, Portfolio2
+- Blockers: None
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Flag Component, Trailhead, 
+- What I'm going to do: Flag Component, P3, Trailhead
+- Blockers: Time
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: P3
+- What I'm going to do: P3
+- Blockers: Internet Connectivity
  
 ## Louis Barrilleaux
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Submission Message, Test, P3
+- What I'm going to do: Submission Message, Portfolio2, P3
+- Blockers: Internet Connectivity, Git System 
 
  ## Matthew McCain
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Timer Component, Documentation
+- What I'm going to do: ERD/Dependency Tree Dependent
+- Blockers: None
 
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Exam Question Component
+- What I'm going to do: PD1, Portfolio2
+- Blockers: Implementation 
 
 ## Reis Taylor
 - What I did:
@@ -273,17 +273,17 @@
 - Blockers: 
 
 ## Samir Kalouf
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P3, Studied
+- What I'm going to do: P3, Porfolio2
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Exam Component
+- What I'm going to do: Reassessing Approach, Client Meeting, PD1
+- Blockers: P3, Organization 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: P3, Meeting with Harvey
+- What I'm going to do: PD1
+- Blockers: P3
  
