@@ -2,10 +2,10 @@
 <!--Insert link to board jam-->
 
 ## Alex Griggs
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Collaborating on the data model
+- How do I continue my success:  Stay in touch on implementations of features
+- What did not go well: Data model/components were more complicated than necessary, also confusion about packages vs github made it hard to write code locally
+- How can I improve: Maybe stick to a consistent standard for publishing code? I'm not sure
 
 ## Charles Zablon
 - What went well:
@@ -29,13 +29,13 @@
 - What went well:
 - How do I continue my success:  
 - What did not go well:
-- How can I improve: : 
+- How can I improve: 
 
  ## Matthew McCain
--What went well: Teamwork and cooperation
--How do I continue my success: Keep working as a team
--What did not go well: Setup was complicated
--How can I improve: Keep things simple
+- What went well: Teamwork and cooperation
+- How do I continue my success:  Keep working as a team
+- What did not go well: Setup was complicated
+- How can I improve: Keep things simple
 
 ## Nate Kappler
 - What went well:
