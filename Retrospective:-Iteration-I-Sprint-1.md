@@ -64,7 +64,10 @@ time trying to fix and unfortunate I did not get it to a working condition.
 - How can I improve: volunteer to work on parts that I don't have experience and maybe don't really want to specifically work on, like documentation and testing and research more into those specific topics
 
 ## Yury Pushkarev
-- What went well:
+- What went well: Was able to complete short answer component on Tuesday
+    Was able to set up login + registration
+    Was able to bypass security configurations (using without sharing keyword + extending access to apex class for specified portfolio)
+    Returned UserId on the front page
 - How do I continue my success:  By continuing to read developer manuals
 - What did not go well:  Javascript – my biggest challenge last week was lack of fundamental JS knowledge. Not only did I search how to utilize template directives but also how to use JS to display it. 
     Lack of practical implementation of template directives, while I was able to write the markup and associated JS code I was never able to troubleshoot code to the point of using it. 
