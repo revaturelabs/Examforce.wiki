@@ -44,16 +44,16 @@
 - How can I improve:  
 
 ## Reis Taylor
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Team members were positive, and helpful to me as I came into this project after it had already began. Despite numerous challenges and competing priorities, this group has remained focused and driven to accomplish tasks related to this latest P3 sprint.
+- How do I continue my success:  Now that my certification exams, that case of food poisoning, and my daughter's massive birthday extravaganza are behind me, there is only the QC and cumulative exam between me and focusing on P3 accomplishments.
+- What did not go well: I did not focus on learning about LWCs ahead of my PD1 attempt, due to my perception that time spent on the subject lacked merit. So, I entered this project not able to contribute to large portions of the requirements.
+- How can I improve: Learn the necessary JavaScript and HTML Markup to help get these LWCs interacting with each other and with the database.
 
 ## Samir Kalouf
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: With the help of Matt we were able to make a timer component and work on the documentation of the project.
+- How do I continue my success:  Continuing to help where I am needed and to continue to work. Also continue to study on the tools we are using for the project.
+- What did not go well: Still have not implemented the timer component so it is still unclearif it will function properly with the exam component.
+- How can I improve: I can improve more on my time management and try to talk more when amongst my team, and to continue studying.
 
 ## Trenton Teasdale
 - What went well:
