@@ -5,7 +5,7 @@
 - What went well: Collaborating on the data model
 - How do I continue my success:  Stay in touch on implementations of features
 - What did not go well: Data model/components were more complicated than necessary, also confusion about packages vs github made it hard to write code locally
-- How can I improve: Maybe stick to a consistent standard for publishing code? I'm not sure
+- How can I improve: Maybe stick to a consistent standard for publishing code? I'm not sure. I also wasn't clear on how we're currently using branches.
 
 ## Charles Zablon
 - What went well:
@@ -26,10 +26,10 @@
 - How can I improve: 
  
 ## Louis Barrilleaux
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: The communication between teams and coordination with individuals was excellent
+- How do I continue my success: Keep learning issues and keep tricks for solving solutions handy.
+- What did not go well: Over complication. 
+- How can I improve: Remember to keep things simple and not overcomplicate
 
  ## Matthew McCain
 - What went well: Teamwork and cooperation
