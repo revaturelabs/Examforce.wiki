@@ -8,9 +8,9 @@
 - How can I improve: Maybe stick to a consistent standard for publishing code? I'm not sure. I also wasn't clear on how we're currently using branches.
 
 ## Charles Zablon
-- What went well:
-- How do I continue my success:  
-- What did not go well:
+- What went well: I was able to do my part for the project and design the a user interface that guests would be using when they first arrive to our site and log in. I also worked with my fellow teammates to complete components that needed some logic to function and redirect users and I was also able to utilize events to bind data to the user interface.
+- How do I continue my success:  I will continue my success by keeping to the standards and instructions given by the client and make sure that I am coordinating with my team members to develop a fluid application worthy of release.
+- What did not go well: I had time management issues but nothing else was too major How can I improve: I can improve by always adhering to the best practices of the sprint framework and agile methodology.
 - How can I improve: 
 
 ## Kathryn Olsen
@@ -38,10 +38,12 @@
 - How can I improve: Keep things simple
 
 ## Nate Kappler
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve:  
+- What went well: Once I got my footing and I got the base logic of how my matching question would work down, work 
+progressed pretty steadily. 
+- How do I continue my success:  I continue my success by continuing to look over the documentation as needed
+- What did not go well:  Iterating over the different questions and associating the users input with them. This is a problem I spent much
+time trying to fix and unfortunate I did not get it to a working condition.
+- How can I improve:   I need to make sure that I seek assistance when I encounter an issue
 
 ## Reis Taylor
 - What went well: Team members were positive, and helpful to me as I came into this project after it had already began. Despite numerous challenges and competing priorities, this group has remained focused and driven to accomplish tasks related to this latest P3 sprint.
@@ -56,13 +58,15 @@
 - How can I improve: I can improve more on my time management and try to talk more when amongst my team, and to continue studying.
 
 ## Trenton Teasdale
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Everyone understanding of how our ERD is structured and asking for help  to make sure its in good shape before we proceed
+- How do I continue my success:  read more documentation, continue writing code to get experience
+- What did not go well: team communication, I would have liked to see everyone talk more about what they would like to work on and how they can feel like they have contributed. during the standups talk about specifics rather than 'i worked on p3' and really actually talk about blockers they have so maybe we can talk about them right then and there during the standup
+- How can I improve: volunteer to work on parts that I don't have experience and maybe don't really want to specifically work on, like documentation and testing and research more into those specific topics
 
 ## Yury Pushkarev
 - What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- How do I continue my success:  By continuing to read developer manuals
+- What did not go well:  Javascript – my biggest challenge last week was lack of fundamental JS knowledge. Not only did I search how to utilize template directives but also how to use JS to display it. 
+    Lack of practical implementation of template directives, while I was able to write the markup and associated JS code I was never able to troubleshoot code to the point of using it. 
+- How can I improve: I started using external website for daily JS challenges. 
+Studying for PD1 will help to improve Salesforce fundamentals
