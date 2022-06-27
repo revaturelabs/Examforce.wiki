@@ -14,10 +14,10 @@
 - How can I improve: 
 
 ## Kathryn Olsen
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: I think we all did a good job of voicing concerns/accepting our faults and figuring out that we need to change our approach.
+- How do I continue my success:  Communication within the group is key, making sure that we are all spending our time best to help the group.
+- What did not go well: We could have done a better job of communicating as a whole group instead of branching off into many small groups and making the situation more stressful.  We may have been able to communicate better if we took a more simple and calm approach.
+- How can I improve: I am going to stay as involved as possible and make sure that I am working where I am most needed for the group.
 
 ## Kory Iwahashi
 - What went well:
@@ -32,10 +32,10 @@
 - How can I improve: : 
 
  ## Matthew McCain
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+-What went well: Teamwork and cooperation
+-How do I continue my success: Keep working as a team
+-What did not go well: Setup was complicated
+-How can I improve: Keep things simple
 
 ## Nate Kappler
 - What went well:
