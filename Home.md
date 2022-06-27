@@ -6,8 +6,11 @@
 2) Install Packages
   - [Custom Objects](https://login.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04t8Z000000HsFZQA0)
 
-### III) Suggestions
+### II) Diagrams
+1) ERD
+2) Dependency Tree
+3) Wireframe
 
-### II) Resources
+### III) Additional Resources
 - [[Development Standards]]
 - [[Feature Requirements]]
