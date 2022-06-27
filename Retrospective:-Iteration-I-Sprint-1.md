@@ -20,10 +20,10 @@
 - How can I improve: I am going to stay as involved as possible and make sure that I am working where I am most needed for the group.
 
 ## Kory Iwahashi
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Not much honestly, we did get some functionality out of a few components, and had some css to make the components look pretty
+- How do I continue my success:  Working hard, understanding the objectives, and communicating efficiently and effectively with the team
+- What did not go well: Ran into a ton of troubleshooting problems. SFDX not working, disorganization, struggled coordinating as a group, component communication not working, many errors trying to retrieve specific data, and an ERD that probably wasn’t suitable for our needs so we had to start back from the ground up.
+- How can I improve: Understand LWC better so I can contribute more and solve more problems as they arise. Communicate with group members when I need help or need to know what they are working on. Help those who may be struggling with their tasks more
  
 ## Louis Barrilleaux
 - What went well: The communication between teams and coordination with individuals was excellent
