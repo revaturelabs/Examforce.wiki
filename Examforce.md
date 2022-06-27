@@ -1,5 +1,3 @@
-## Table of Contents
-
 ### I) Installation
 1) Create Roles & Profiles <br />
 [[Roles and Profiles]]
