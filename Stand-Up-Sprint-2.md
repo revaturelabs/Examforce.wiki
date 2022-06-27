@@ -1,0 +1,289 @@
+# 06/20/22
+ 
+## Alex Griggs
+- What I did: Database team polished Schema, Package System
+- What I'm going to do: Prepare for QC, P3
+- Blockers: None
+
+## Charles Zablon
+- What I did: Trailheads
+- What I'm going to do: QC
+- Blockers: Time
+
+## Kathryn Olsen
+- What I did: Studied for QC, P3, Trailhead
+- What I'm going to do: QC, Quizes, Trailhead
+- Blockers: Time
+
+## Kory Iwahashi
+- What I did: LWC Notes
+- What I'm going to do: P3
+- Blockers: Very busy weekend, Sleep
+ 
+## Louis Barrilleaux
+- What I did: Review Notes and Videos, Trailhead, P3 Meetings
+- What I'm going to do: QC
+- Blockers: Internet
+
+ ## Matthew McCain
+- What I did: ERD, Package work
+- What I'm going to do: Package work
+- Blockers: None
+
+## Nate Kappler
+- What I did: Trailhead, Study for Quizes & QC
+- What I'm going to do: QC, P3
+- Blockers: None
+
+## Reis Taylor
+- What I did: Reviewed PD1 Focus on Force, Notecards
+- What I'm going to do: Study LWC
+- Blockers: Daughters at Camp/Birthday Party
+
+## Samir Kalouf
+- What I did: Package Trailheads, LWC
+- What I'm going to do: Quizes, P3 work
+- Blockers: None
+
+## Trenton Teasdale
+- What I did: Studied Notes/Trailheads
+- What I'm going to do: PD1, P3
+- Blockers: None
+
+## Yury Pushkarev
+- What I did: Lecture Notes | Code Along 
+- What I'm going to do: P3, PD1
+- Blockers: P3 PD1
+ 
+ 
+# 06/21/22
+ 
+## Alex Griggs
+- What I did: P3
+- What I'm going to do: Implementations of P3
+- Blockers: None
+
+## Charles Zablon
+- What I did: Flash Cards
+- What I'm going to do: Flash Cards, PD1
+- Blockers: None
+
+## Kathryn Olsen
+- What I did: P3, Quizes, Trailheads PD1
+- What I'm going to do: Component, Trailheads
+- Blockers: None
+
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers:
+ 
+## Louis Barrilleaux
+- What I did: Code Along, Notes, Trailhead, P3
+- What I'm going to do: Packages, P3
+- Blockers: Internet Connectivity
+
+ ## Matthew McCain
+- What I did: Project Planning, LWC Notes
+- What I'm going to do: P3 Question Component
+- Blockers: None
+
+## Nate Kappler
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Reis Taylor
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Samir Kalouf
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Trenton Teasdale
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+
+# 06/22/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Charles Zablon
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kathryn Olsen
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kory Iwahashi
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+ 
+## Louis Barrilleaux
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+ ## Matthew McCain
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Nate Kappler
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Reis Taylor
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Samir Kalouf
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Trenton Teasdale
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+
+# 06/23/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Charles Zablon
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kathryn Olsen
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kory Iwahashi
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+ 
+## Louis Barrilleaux
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+ ## Matthew McCain
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Nate Kappler
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Reis Taylor
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Samir Kalouf
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Trenton Teasdale
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+
+# 06/24/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Charles Zablon
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kathryn Olsen
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Kory Iwahashi
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+ 
+## Louis Barrilleaux
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+ ## Matthew McCain
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Nate Kappler
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Reis Taylor
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
+## Samir Kalouf
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Trenton Teasdale
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did: 
+- What I'm going to do: 
+- Blockers: 
+ 
