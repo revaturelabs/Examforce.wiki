@@ -4,18 +4,19 @@
 - Matt
 
 ### Home Page
-
-
-### Exam
-- Reis
-- Kathryn
+- Yury
 - Kory
 - Charles
-- Nate
+- Reis
+
+### Exam
 - Trenton
+- Kory
+- Kat
+- Nate
 
 ### Testing
-- Matt
+- Kat
 - Alex
 - Louis
 
