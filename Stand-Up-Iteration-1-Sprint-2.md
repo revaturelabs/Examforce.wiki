@@ -59,44 +59,44 @@
 # 06/28/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Jest Testing, Studied for QC, Studied for PD1
+- What I'm going to do: Jest Testing Exam Component, QC, Quiz
+- Blockers: Time
 
 ## Charles Zablon
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC, Practice PD1
+- What I'm going to do: Study for PD1
+- Blockers: None
 
 ## Kathryn Olsen
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC, Studied for PD1, Infosys Application
+- What I'm going to do: QC, Quizes, PD1, P3
+- Blockers: Time 
 
 ## Kory Iwahashi
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, Infosys Application, QC
+- What I'm going to do: QC, Quizes, PD1
+- Blockers: Sleep, Time
  
 ## Louis Barrilleaux
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, QC, Quiz, Practice PD1
+- What I'm going to do: QC, Quizes, P3
+- Blockers: Internet Connectivity
 
  ## Matthew McCain
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: User Answer saved, Radio Buttons cleared, Documentation
+- What I'm going to do: Studied for QC, Documentation, Time Component 
+- Blockers: None
 
 ## Nate Kappler
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC, P3, PD1
+- What I'm going to do: QC, PD1
+- Blockers: None
 
 ## Reis Taylor
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: JavaScript Fundamentals
+- What I'm going to do: Exam, QC
+- Blockers: LWC
 
 ## Samir Kalouf
 - What I did: 
@@ -104,14 +104,14 @@
 - Blockers: 
 
 ## Trenton Teasdale
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Focus on Force, Exam Component
+- What I'm going to do: Exam Component, P3, Quiz
+- Blockers: MVP working
 
 ## Yury Pushkarev
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, Infosys Application, Studied for QC
+- What I'm going to do: QC, P3, Quizes
+- Blockers: Time
 
 
 # 06/29/22
