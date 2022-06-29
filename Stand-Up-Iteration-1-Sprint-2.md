@@ -117,9 +117,9 @@
 # 06/29/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Cumulative QC, Jest Testing
+- What I'm going to do: Quiz, PD1 
+- Blockers: Time 
 
 ## Charles Zablon
 - What I did: 
@@ -127,49 +127,49 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, Apex, Study focus on force
+- What I'm going to do: Quiz, Submit Button, PD1
+- Blockers: Time
 
 ## Kory Iwahashi
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, Apex Challenges, P3
+- What I'm going to do: P3, PD1
+- Blockers: Time
  
 ## Louis Barrilleaux
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, Studied, Onboarding Meeting, P3
+- What I'm going to do: P3, Submit Button, Cumulative Test, PD1, Admin Retake
+- Blockers: Internet Connectivity 
 
  ## Matthew McCain
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, PD1, Flag Question Button
+- What I'm going to do: Finish Flag, Study
+- Blockers: None
 
 ## Nate Kappler
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, P3, Studied for PD1 and Quiz
+- What I'm going to do: PD1, Focus on Force, Study
+- Blockers: Time
 
 ## Reis Taylor
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Portfolio/Website, Interviews
+- What I'm going to do: Exam Question
+- Blockers: Deployment Issues
 
 ## Samir Kalouf
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, QC, PD1
+- What I'm going to do: Final Exam, Study for PD1, P3
+- Blockers: None
 
 ## Trenton Teasdale
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, Timer Component
+- What I'm going to do: Exam Component, User Stories
+- Blockers: Getting Login screen to send info to component and submit button
 
 ## Yury Pushkarev
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, P3, Focus on Force
+- What I'm going to do: Cumulative Quiz, P3, Focus on Force
+- Blockers: P3, PD1
 
 
 # 06/30/22
