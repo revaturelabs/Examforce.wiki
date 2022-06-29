@@ -7,7 +7,7 @@
 ### II) Diagrams
 1) ERD
 2) Dependency Tree
-3) [Wireframe](Wireframes/readme.md)
+3) [Wireframe](Wireframes)
 
 ### III) Additional Resources
 - [[Development Standards]]
