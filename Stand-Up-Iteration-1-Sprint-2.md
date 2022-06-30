@@ -175,59 +175,59 @@
 # 06/30/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Cert Exam prep
+- What I'm going to do: catchup on P3 work.
+- Blockers: time
 
 ## Charles Zablon
-- What I did: 
-- What I'm going to do: 
+- What I did: P3 Home Page
+- What I'm going to do: PD1 study, P3 Home Page
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did: 
-- What I'm going to do: 
+- What I did: cumulative exam, P3, apex testing trailhead document,
+- What I'm going to do: complete testing, focus on force.
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, PD1 study
+- What I'm going to do: getting query to work
+- Blockers:  
  
 ## Louis Barrilleaux
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz, P3 Apex Testing
+- What I'm going to do: P3 Apex testing, cert Exam prep
+- Blockers: internet connection
 
  ## Matthew McCain
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz, reviewed document flag button
+- What I'm going to do: flagg button P3
+- Blockers: burnout
 
 ## Nate Kappler
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz, study for cert exam
+- What I'm going to do: study cert, take cert exam, P3 work
+- Blockers: P3 bug
 
 ## Reis Taylor
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz, P3 Reviewed document on lightning combo boxes.
+- What I'm going to do: continue with lightning combo boxes
+- Blockers: burnout
 
 ## Samir Kalouf
-- What I did: 
-- What I'm going to do: 
+- What I did: Quiz, P3, studied for PD1
+- What I'm going to do: P3
 - Blockers: 
 
 ## Trenton Teasdale
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz, popups on P3, 
+- What I'm going to do: P3 popup correctly on selection and submit exam, propagate event to close exam.
+- Blockers: CSS
 
 ## Yury Pushkarev
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: Quiz , P3, Study PD1, Focus on force
+- What I'm going to do: focus on force, p 3
+- Blockers: p3 pd1
 
 
 # 07/01/22
