@@ -233,57 +233,57 @@
 # 07/01/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do: 
+- What I did: took PD1
+- What I'm going to do: client meeting, review for presentation 
 - Blockers: 
 
 ## Charles Zablon
-- What I did: 
-- What I'm going to do: 
+- What I did: Home Page and added function, add and launch exam, log out from home page, implement log in, greete by first name, soql query to get assigned exam, PD1 exam study
+- What I'm going to do: coordinate and study for PD1
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, focus on force PD!, Testing 
+- What I'm going to do: P3, focus on force PD!, Testing 
+- Blockers: time managment
 
 ## Kory Iwahashi
-- What I did: 
-- What I'm going to do: 
+- What I did: P3 home page and insert lightning cards to take to exam component, studied PD1
+- What I'm going to do: P3 
 - Blockers: 
  
 ## Louis Barrilleaux
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3 and testing
+- What I'm going to do: testing and PD1 
+- Blockers: internet connectivity
 
  ## Matthew McCain
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3 exam component to submit, flag question relate cases, html form
+- What I'm going to do: data bin with record form
+- Blockers: cases 
 
 ## Nate Kappler
-- What I did: 
-- What I'm going to do: 
+- What I did: P3 work, took cert exam
+- What I'm going to do: p3 work and presentation
 - Blockers: 
 
 ## Reis Taylor
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: created functioning question in js and it works in lightning 
+- What I'm going to do: getting submit button
+- Blockers: time and exhaustion 
 
 ## Samir Kalouf
-- What I did: 
-- What I'm going to do: 
+- What I did: P3, study PD1
+- What I'm going to do: P3 presentation 
 - Blockers: 
 
 ## Trenton Teasdale
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3 working as expected sending send flag, send DML statement and calculate score
+- What I'm going to do: get homepage to look pretty
+- Blockers: PD1
 
 ## Yury Pushkarev
-- What I did: 
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3, focus on force 
+- What I'm going to do: P3, focus on force 
+- Blockers: P3, focus on force
  
