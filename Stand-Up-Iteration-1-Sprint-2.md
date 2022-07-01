@@ -254,7 +254,7 @@
  
 ## Louis Barrilleaux
 - What I did: P3 and testing
-- What I'm going to do: testing and PD1 
+- What I'm going to do: testing and PD1, prioritize code "polish" and presentation
 - Blockers: internet connectivity
 
  ## Matthew McCain
