@@ -20,10 +20,10 @@
 - How can I improve: Continue to Study
 
 ## Kory Iwahashi
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Got the home component to connect to the exam component. Implemented Charles’ homepage design and stylized the lightning cards and created a logo for our project
+- How do I continue my success: Keep communicating with my cohort and stay up to date on tasks that need to be completed.
+- What did not go well: Wasted a bit too much time on the logo, and not enough time to implement exam history
+- How can I improve: Be more efficient with my time
  
 ## Louis Barrilleaux
 - What went well:
