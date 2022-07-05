@@ -38,10 +38,10 @@
 - How can I improve: Create a daily ritual of reviewing the Kanban board and wiki.
 
 ## Nate Kappler
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve:  
+- What went well: Finishing my P3 component went pretty smoothly despite the few roadblocks I had
+- How do I continue my success: I will continue my success by working to ensure that my part of the presentation goes well and studying up for my second cert attempt
+- What did not go well: My PD1 certification attempt, I did better than I thought I would but obviously I still have the brush up on my salesforce programming skills
+- How can I improve: I can study much harder for my second attempt and work with my team to finish up our last week
 
 ## Reis Taylor
 - What went well: The implementation of a matching question component format without making significant changes to the data model and the refactoring of 
