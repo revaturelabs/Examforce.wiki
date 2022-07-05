@@ -53,7 +53,7 @@ Categories should be as follows:
 -	Other
 
 ## User Story: Submit Exam #10
-#### Story Points : 4
+#### Story Points : 7
 A Registered User should be able to submit an exam in progress. Upon doing so a confirmation modal should display asking the user if they are sure they want to submit it. It should highlight any remaining unanswered questions, or questions still marked for review. If the submission is confirmed, the score should be calculated and results displayed for the Registered User.
 
 ## User Story: Exam Creation #11
