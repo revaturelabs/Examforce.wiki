@@ -6,6 +6,8 @@
 
 ### II) Diagrams
 1) ERD
+[Examforce.pdf](https://github.com/revaturelabs/Examforce/files/9048659/Examforce.pdf)
+
 2) Dependency Tree
 3) Wireframe
 
