@@ -1,7 +1,15 @@
 ## Team Retrospective 
+
+### What went well: The team was able to Reorganize and restart the project based off of a complete overhaul of the data model. The team met the MVP requirements for completing the project. As a team we learned from past mistakes and improved coordination.
+ 
+### Difficulties: Coordinating as a group was found to be a challenge in the first week as we had not participated in such a large group project before.  Dividing up tasks between the sub teams and individuals more effectively was a challenge.  Data model quality presented more of a challenge than anticipated.  Stress and low moral from lack of progress at the end of week 1 was a factor. Lightning Web components and communication between the different components was a team wide challenge.  
+
+### future implementation: Exam history, Adding questions through Gift format, approval process for quality analysis, short answers and matching questions implemented, links on home page, added functionality on home page, implement different components more than just exam.    
+
+
 <!--Insert link to board jam-->
 
-### Story points completed: 30
+### Story points completed: 38
 
 ## Alex Griggs
 - What went well: We did a pretty good job pivoting from our earlier data model to something that would better serve our needs.
