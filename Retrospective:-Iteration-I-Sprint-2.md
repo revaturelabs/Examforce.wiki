@@ -14,10 +14,10 @@
 - How can I improve: By doing more lwc and getting some more javascript practice.
 
 ## Kathryn Olsen
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Teamwork
+- How do I continue my success:  Teamwork, Study
+- What did not go well:  I used the support of my team to solve some issues that I need to study more in order to solve on my own.
+- How can I improve: Continue to Study
 
 ## Kory Iwahashi
 - What went well:
