@@ -26,10 +26,10 @@
 - How can I improve: Be more efficient with my time
  
 ## Louis Barrilleaux
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: : 
+- What went well: The coordintation and communication between the teams and subteams reorganized the entier project and allowed the changes to be implimented in a quick and effiecent manner. 
+- How do I continue my success: Increase knowledge in the subjects. 
+- What did not go well: The entire course is fast paced and very instructive. In many cases this creates a need to absorb information swiftly and them impliment it. difficulty with one subject makes building on the project difficult. This difficulty was encountered and overcome through the self instruction, research and implimentation of Apex testing and Lightning web components.
+- How can I improve: : Utilize certain instructional aids more and learn at a quicker pace.
 
  ## Matthew McCain
 - What went well: Working as a team and dividing tasks into sub-groups. Helping each other out where needed.
