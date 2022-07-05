@@ -8,7 +8,7 @@ A Registered User should be able to login to the experience. <br />
 A Guest should be able to register as a user.
 
 ## User Story: Select Exam #3
-#### Story Points : 4
+#### Story Points : 6
 Registered Users should be able to select an available exam to start the exam.
 
 ## User Story: Answer Exam Questions #4
