@@ -2,10 +2,10 @@
 <!--Insert link to board jam-->
 
 ## Alex Griggs
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: We did a pretty good job pivoting from our earlier data model to something that would better serve our needs.
+- How do I continue my success: Study the code base, understand how it all fits together.
+- What did not go well: I bear a lot of responsibility for the early data model that ended up causing a lot of problems.
+- How can I improve: Get better at JavaScript and LWC.
 
 ## Charles Zablon
 - What went well:
