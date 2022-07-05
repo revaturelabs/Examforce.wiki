@@ -56,10 +56,10 @@
 - How can I improve: To continue to practice what i learned.
 
 ## Trenton Teasdale
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: getting all the components neatly integrated together, getting the buttons working and getting 3/5 question types to connect, except for short answer and matching questions, the others were basically plug and play. Also the style for the homepage is nice, although i'm not a fan of the background image all looks well. 
+- How do I continue my success:  continue working as a team, make sure I ask people what they are working on so people dont double work
+- What did not go well: some members of the team have contributed very little and should have taken more initiative to find things they could work on 
+- How can I improve: get more practice with github as i ran into a couple issues with overwriting, need to read the changes to make sure nothing is being over written before committing
 
 ## Yury Pushkarev
 - What went well:
