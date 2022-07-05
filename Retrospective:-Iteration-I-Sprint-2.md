@@ -1,6 +1,8 @@
 ## Team Retrospective 
 <!--Insert link to board jam-->
 
+## Story points: 30
+
 ## Alex Griggs
 - What went well: We did a pretty good job pivoting from our earlier data model to something that would better serve our needs.
 - How do I continue my success: Study the code base, understand how it all fits together.
