@@ -8,10 +8,10 @@
 - How can I improve: Get better at JavaScript and LWC.
 
 ## Charles Zablon
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: I was able to complete site wireframes for the project and interface design guests would be using when they first arrive to our site and launch an exam. I also worked with my fellow teammates to complete the homepage as well as other components that needed some backend logic to function and redirect users according to what they tapped on the website. 
+- How do I continue my success: I will continue my success by keeping to the standards and instructions given by the client and make sure that I am coordinating with my team members to develop a fluid application that meets those standards. 
+- What did not go well: I had time management issues but nothing else was too major 
+- How can I improve: By doing more lwc and getting some more javascript practice.
 
 ## Kathryn Olsen
 - What went well:
