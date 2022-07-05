@@ -50,10 +50,10 @@
 - How can I improve: 
 
 ## Samir Kalouf
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: We got a lot of work done on the documentation and we were able to get the flag component somewhat working
+- How do I continue my success: Continue to work and to practice what I have learned.  
+- What did not go well: The flag component that I created did not work with our project, but its fine because we still got work done on it.
+- How can I improve: To continue to practice what i learned.
 
 ## Trenton Teasdale
 - What went well:
