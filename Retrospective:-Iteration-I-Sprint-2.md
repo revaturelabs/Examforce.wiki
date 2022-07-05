@@ -44,10 +44,12 @@
 - How can I improve:  
 
 ## Reis Taylor
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: The implementation of a matching question component format without making significant changes to the data model and the refactoring of 
+  that same component to match, more closely, the needs of the client.
+- How do I continue my success: Work with my team to ensure its smooth integration from the files pushed to GitHub.
+- What did not go well: Upon viewing my first release of the component, the client felt that its initial design did not match their needs.
+- How can I improve: In addition to the time spent planning the implementation for the component within the current data model, additional time and 
+  consideration should be given to the business requirements to better ensure that the product created matches the product requested.
 
 ## Samir Kalouf
 - What went well: We got a lot of work done on the documentation and we were able to get the flag component somewhat working
