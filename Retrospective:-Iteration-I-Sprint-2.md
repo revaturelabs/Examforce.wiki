@@ -63,6 +63,12 @@
 
 ## Yury Pushkarev
 - What went well:
+o	We completed Home page
+o	Integrated home page together with the Exam page
 - How do I continue my success:  
+o	Practice lightning component implementation
 - What did not go well:
+o	Small syntax change prevented me from troubleshooting output, the bug took several hours to resolve. 
 - How can I improve: 
+o	Daily coding challenges
+o	Continue reviewing documentation 
