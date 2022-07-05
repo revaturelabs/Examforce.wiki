@@ -18,7 +18,8 @@
 
 
 Below is pending review:
-### Our application is open for all users with internet access, upon visiting the home page anonymous user is able to sign up for a new account and after username/password authentication able to access customized Home page where individuals will be able to review one or more exams assigned to them by Administrators.
+
+Our application is open for all users with internet access, upon visiting the home page anonymous user is able to sign up for a new account and after username/password authentication able to access customized Home page where individuals will be able to review one or more exams assigned to them by Administrators.
 
 Registration is enabled via Administration panel within Digital Experiences|Workspaces utilizing "Build Your OWN (LWC)" template. After user enters uniquely identifying information (Name, username, password, etc.) a Contact record is created within Salesforce. Contact will automatically relate to an existing Account and profile, both of which are specified within Administration panel | Login & Registration | Registration Page Configuration.
 - For account, we created an Account labeled Examforce
@@ -32,9 +33,9 @@ The purpose of Assigned_Exam__c object is to represent a unique instance(copy) o
 
 Assigned_Exam__c fields:
 - Score - Total score achieved by the user out of 100%
--Answered_Question__c fields:
+Answered_Question__c fields:
 - User Answer - Actual answer provided by an individual (For example, true in a True/False question or C in the multiple choice category)
-Answered Correct - A boolean value displaying whether individual correctly answered the question
+- Answered Correct - A boolean value displaying whether individual correctly answered the question
  
 Lastly, Exam__c, Question__c and Question_Pool__c objects:
 Exam__c is a collection of Questions and General Information as specified by an Administrator. At the moment, Questions are generated manually and stored within Question__c object which contains majority of required fields, with the exception of Question Categories that are stored within Question_Pool__c object. Question Pools represent questions with related topics, for example all Javascript questions or all Visualforce questions would be assign to a different question pool which will be used to generate a unique Exam as specified by an Administrator. 
