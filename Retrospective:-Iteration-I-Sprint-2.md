@@ -32,10 +32,10 @@
 - How can I improve: : 
 
  ## Matthew McCain
-- What went well:
-- How do I continue my success:  
-- What did not go well:
-- How can I improve: 
+- What went well: Working as a team and dividing tasks into sub-groups. Helping each other out where needed.
+- How do I continue my success: Continue being a team player
+- What did not go well: Keeping track of required tasks
+- How can I improve: Create a daily ritual of reviewing the Kanban board and wiki.
 
 ## Nate Kappler
 - What went well:
