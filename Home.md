@@ -16,7 +16,7 @@
 - [[Feature Requirements]]
 
 
-<!--
+
 Below is pending review:
 
 Our application is open for all users with internet access, upon visiting the home page anonymous user is able to sign up for a new account and after username/password authentication able to access customized Home page where individuals will be able to review one or more exams assigned to them by Administrators.
@@ -40,4 +40,4 @@ Answered_Question__c fields:
  
 Lastly, Exam__c, Question__c and Question_Pool__c objects:
 Exam__c is a collection of Questions and General Information as specified by an Administrator. At the moment, Questions are generated manually and stored within Question__c object which contains majority of required fields, with the exception of Question Categories that are stored within Question_Pool__c object. Question Pools represent questions with related topics, for example all Javascript questions or all Visualforce questions would be assign to a different question pool which will be used to generate a unique Exam as specified by an Administrator. 
--->
+
