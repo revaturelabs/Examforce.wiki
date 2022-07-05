@@ -2,7 +2,7 @@
 1) Create Roles & Profiles <br />
 [[Roles and Profiles]]
 2) Install Packages <br />
-[Custom Objects](https://login.salesforce.com/?ec=302&startURL=%2Fpackaging%2FinstallPackage.apexp%3Fp0%3D04t8Z000000HsFZQA0)
+[Examforce](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8Z000000tcG2QAI)
 
 ### II) Diagrams
 1) ERD
