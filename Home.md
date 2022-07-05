@@ -33,6 +33,7 @@ The purpose of Assigned_Exam__c object is to represent a unique instance(copy) o
 
 Assigned_Exam__c fields:
 - Score - Total score achieved by the user out of 100%
+
 Answered_Question__c fields:
 - User Answer - Actual answer provided by an individual (For example, true in a True/False question or C in the multiple choice category)
 - Answered Correct - A boolean value displaying whether individual correctly answered the question
