@@ -82,4 +82,4 @@ An Admin should be able to import bulk questions in GIFT format, assign them a c
 
 ## User Story: Exam History #15
 #### Story Points : 5
-*No Description Given*
+A Registered User should be able to see a list of past exam attempts and get their score breakdown from that attempt.
