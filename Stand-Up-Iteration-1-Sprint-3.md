@@ -26,89 +26,89 @@
 *  blockers:
 
 ## Matt
-### did yesterday:PD1 study, documentation, packaging 
-### do today:documentation and packaging
-### blockers:
+*  did yesterday:PD1 study, documentation, packaging 
+*  do today:documentation and packaging
+*  blockers:
 
 ## Nate Kappler
-### did yesterday:cert analysis
-### do today:presentation prep
-### blockers:
+*  did yesterday:cert analysis
+*  do today:presentation prep
+*  blockers:
 
 ## Yury
-### did yesterday:study, took cert
-### do today:documentation, presentation
-### blockers:nerves
+*  did yesterday:study, took cert
+*  do today:documentation, presentation
+*  blockers:nerves
 
 ## Charles Zablon
-### did yesterday:PD1 study,
-### do today:
-### blockers:
+*  did yesterday:PD1 study,
+*  do today:
+*  blockers:
 
 ## Trenton Teasdale
-### did yesterday:PD1, question types added, multi select
-### do today:power point, fine tuning
-### blockers:
+*  did yesterday:PD1, question types added, multi select
+*  do today:power point, fine tuning
+*  blockers:
 
 ## Louis
-### did yesterday:PD1, badges, P3 study
-### do today:presentation
-### blockers:internet connectivity
+*  did yesterday:PD1, badges, P3 study
+*  do today:presentation
+*  blockers:internet connectivity
 
 
 # 7/6/2022
 
 ## Reis
-### did yesterday; Presentation prep, developed outline
-### did today:intro, soql, visual force, aura components
-### blockers:pet death
+*  did yesterday; Presentation prep, developed outline
+*  did today:intro, soql, visual force, aura components
+*  blockers:pet death
 
 ## Yury
-### did yesterday;Presentation prep, documentation, 
-### did today:interview prepe
-### blockers:interview prep announcment timing
+*  did yesterday;Presentation prep, documentation, 
+*  did today:interview prepe
+*  blockers:interview prep announcement timing
 
 ## Kathryn
-### did yesterday;P3 presentation prep, study for interviews
-### did today:P3 presentation prep, study for interviews
-### blockers:interview 
+*  did yesterday;P3 presentation prep, study for interviews
+*  did today:P3 presentation prep, study for interviews
+*  blockers:interview 
 
 ## Alex Griggs
-### did yesterday;Presentation prep
-### did today:finish presentation
-### blockers:feeling ill
+*  did yesterday;Presentation prep
+*  did today:finish presentation
+*  blockers:feeling ill
 
 ## Matt
-### did yesterday; made package, updated documentation
-### did today:Presentation prep
-### blockers:
+*  did yesterday; made package, updated documentation
+*  did today:Presentation prep
+*  blockers:
 
 ## Trenton
-### did yesterday;package function
-### did today:presentation, package
-### blockers:
+*  did yesterday;package function
+*  did today:presentation, package
+*  blockers:
 
 ## Nate
-### did yesterday;Presentation prep 
-### did today:presentation prep, interview preparation
-### blockers:time for interview 
+*  did yesterday;Presentation prep 
+*  did today:presentation prep, interview preparation
+*  blockers:time for interview 
 
 ## Kory
-### did yesterday;outline presentation, slides, presentation, interview prep
-### did today:p3 presentation, prep for interview
-### blockers:
+*  did yesterday;outline presentation, slides, presentation, interview prep
+*  did today:p3 presentation, prep for interview
+*  blockers:
 
 ## Charles
-### did yesterday;interview prep, presentation prep
-### did today:interview prep, presentation prep
-### blockers:
+*  did yesterday;interview prep, presentation prep
+*  did today:interview prep, presentation prep
+*  blockers:
 
 ## Louis
-### did yesterday;slide creation, presentation preparation, mock presentation
-### did today: presentation prep, review material SOQL, apex, VisualForce, Aura, interview preparation 
-### blockers:internet Connectivity
+*  did yesterday;slide creation, presentation preparation, mock presentation
+*  did today: presentation prep, review material SOQL, apex, VisualForce, Aura, interview preparation 
+*  blockers:internet Connectivity
 
 ## Samir
-### did yesterday;
-### did today:
-### blockers:
+*  did yesterday;
+*  did today:
+*  blockers:
