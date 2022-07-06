@@ -1,29 +1,29 @@
 # 7/5/2022
 
-## Kory Iwahashi
-### # did yesterday:work on P3, designed a logo, changed background, style, different questions working
-### # do today:p3 
-### # blockers:
+ ## Kory Iwahashi
+*  did yesterday:work on P3, designed a logo, changed background, style, different questions working
+*  do today:p3 
+*  blockers:
 
 ## Reis Taylor
-### did yesterday:matching question
-### do today:finishing touches and presentation
-### blockers:
+*  did yesterday:matching question
+*  do today:finishing touches and presentation
+*  blockers:
 
 ## Kathryn Olson
-### did yesterday:study, cert exam, power point
-### do today:P3, Power point
-### blockers:internet connectivity
+*  did yesterday:study, cert exam, power point
+*  do today:P3, Power point
+*  blockers:internet connectivity
 
 ## Alex
-### did yesterday:cert exam, P3 sub team check, presentation prep, study code base
-### do today: study code base
-### blockers:
+*  did yesterday:cert exam, P3 sub team check, presentation prep, study code base
+*  do today: study code base
+*  blockers:
 
 ## Samier
-### ## did yesterday:P3 work, study for PD1, 
-### ## do today:P3, presentation
-### ## blockers:
+*  did yesterday:P3 work, study for PD1, 
+*  do today:P3, presentation
+*  blockers:
 
 ## Matt
 ### did yesterday:PD1 study, documentation, packaging 
@@ -40,7 +40,7 @@
 ### do today:documentation, presentation
 ### blockers:nerves
 
-## Charles
+## Charles Zablon
 ### did yesterday:PD1 study,
 ### do today:
 ### blockers:
