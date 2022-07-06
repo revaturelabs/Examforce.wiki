@@ -104,8 +104,8 @@
 ### blockers:
 
 Louis
-### did yesterday;
-### did today: presentation prep, review material SOQL, apex, visualforce, Aura, interview preparation 
+### did yesterday;slide creation, presentation preparation, mock presentation
+### did today: presentation prep, review material SOQL, apex, VisualForce, Aura, interview preparation 
 ### blockers:internet Connectivity
 
 ### did yesterday;
