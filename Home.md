@@ -8,7 +8,7 @@ This application is open for all users with internet access, upon visiting the h
 3) Create an Account labeled Examforce
 4) Enable and Create an Experience site, and implement the "Build Your Own (LWR)" template
 5) Enable user registration, associating new accounts to the Examforce Account
-  - Administration panel | Login & Registration | Registration Page Configuration
+    - Administration panel | Login & Registration | Registration Page Configuration
 
 ### II) Diagrams
 1) ERD
